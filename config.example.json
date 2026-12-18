@@ -1,0 +1,33 @@
+{
+  "workspace_root": "./workspace",
+  "cache_dir": "_cache",
+  "fonts_dir": "_shared/fonts",
+  "fonts": {
+    "regular": "NotoSansSC-Regular.otf",
+    "bold": "NotoSansSC-Bold.otf"
+  },
+  "default_ratio": "9:16",
+  "fps": 30,
+  "voice": {
+    "engine": "edge-tts",
+    "name": "zh-CN-XiaoxiaoNeural",
+    "rate": 1.2
+  },
+  "render_strategy": "hybrid_colab_first",
+  "_render_strategy_note": "支持 hybrid_colab_first（本地轻检+Colab重渲染，默认）或 local_only（纯本地渲染）",
+  "audio_target_lufs": -14.0,
+  "subtitle_limits": {
+    "16:9": 14,
+    "9:16": 11
+  },
+  "safe_zone": {
+    "9:16": {
+      "top": 0.1,
+      "bottom": 0.22,
+      "right": 0.14
+    },
+    "16:9": {
+      "bottom": 0.15
+    }
+  }
+}

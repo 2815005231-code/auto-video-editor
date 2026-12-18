@@ -1,0 +1,25 @@
+# 本地配置与缓存
+config.json
+_cache/
+
+# 字体文件（请按文档自行下载放置到工作区）
+*.otf
+*.ttf
+
+# 音视频素材、成品与打包产物
+*.mp4
+*.mov
+*.wav
+*.mp3
+*.zip
+
+# 依赖与构建临时文件
+node_modules/
+__pycache__/
+
+# 操作系统元数据
+.DS_Store
+Thumbs.db
+
+# 个人或测试视频项目目录
+202*_*
